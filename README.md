@@ -1,17 +1,16 @@
 # MY-PORTFOLIO
-HELLO EVERYONE! THIS IS MY PORTFOLIO
 <h1 align="center">Hi 👋, I'm Paridhi Nagar</h1>
-<h3 align="center">A passionate learner, coder, and creator from India 🇮🇳</h3>
+<h3 align="center">A passionate learner and coder. 🇮🇳</h3>
 
-<img align="right" alt="Coding" width="350" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
 
-- 🌱 I’m currently learning *Web Development, C Programming, and Open Source*
+
+- 🌱 I’m currently learning *C Programming, and Open Source*
 
 - 💬 Ask me about *C, GitHub, Ubuntu, or anything tech-related*
 
 - 💡 Fun fact: I love mixing creativity with code!
 
-- ⚡ Hobbies: Doodling 🎨 | Health videos 📹 | Tech experiments 🧪
+- ⚡ Hobbies: Doodling 🎨 | Dancing 💃 | Baking 👩‍🍳
 
 ---
 
