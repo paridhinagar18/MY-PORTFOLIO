@@ -1,6 +1,6 @@
 # MY-PORTFOLIO
 <h1 align="center">Hi 👋, I'm Paridhi Nagar</h1>
-<h3 align="center">A passionate learner and coder. 🇮🇳</h3>
+<h3 align="center">A passionate learner and coder. </h3>
 
 
 
@@ -24,18 +24,14 @@
 
 ---
 
-### 📊 GitHub Stats:
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=paridhinagar&show_icons=true&theme=radical" width="45%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=paridhinagar&theme=radical" width="45%" />
-</p>
+
 
 ---
 
 ### 🌐 Connect with me:
 <p>
-  <a href="mailto:your-email@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/your-linkedin" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:your-paridhinagar18@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/paridhi-nagar-175053377?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 </p>
 
 ---
